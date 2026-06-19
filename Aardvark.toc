@@ -1,0 +1,13 @@
+## Title: Aardvark 4 BC |cff00ffff  ABC 12.3.2.05
+## Interface: 20501
+## Author: Walkerbo
+## Email: walkerbo.saurfang@gmail.com
+## Notes: Your one stop sell, destroy and repair addon. Now with added keybonds, lists,scales and a complimentary action bar! Don't settle for anything less.
+## Version: ABC 12.3.2.05
+## Date: Saturday 3 July 2021
+## SavedVariables: AVKGlobalSettings AVKGlobalSellTable AVKGlobalDestroyTable AVKGlobalProtectTable
+## SavedVariablesPerCharacter: AVKCharacterSellTable AVKCharacterDestroyTable AVKCharacterProtectTable
+
+
+## Bindings.xml
+Aardvark.lua
